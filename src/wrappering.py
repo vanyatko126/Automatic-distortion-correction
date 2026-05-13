@@ -16,7 +16,3 @@ def Wrapper(path_to_image, chess_pattern_size):
     draw_edges(vertical_edges, horizontal_edges, chess_pattern_size, chess,sorted_corners_x, sorted_corners_y)
     final_mse = counting_rmse(vertical_edges, sorted_corners_x, horizontal_edges, sorted_corners_y, chess_pattern_size)
     print(final_mse)
-    # for i in range(1):
-        # cv2.circle(chess, (int(sorted_corners_x[i][0]), int(sorted_corners_x[i][1])), 3, (0, 0, 255), 3)
-    # cv2.imwrite('lol.jpg', chess)
-    # output_metrics(horizontal_mse, vertical_mse, final_mse)
